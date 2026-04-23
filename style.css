@@ -1,0 +1,22 @@
+.cssexterno{
+    color: black; background-color: darkred; font-size: 30px; text-align: center;
+} /* usei class para nomear uma parte do texto e mudar suas configurações de estilo, sempre que usar class colocar o . antes para o css e colocar a tag link no index */
+
+body{
+    background-color: hotpink;
+} /* usei a tag body para mudar a cor de fundo  */
+h1{
+text-align: center; font-size: 70px;
+}  /* mudei o estilo do titulo da pagina */ 
+header{
+    text-align: center; background-color: mediumvioletred; font-size: 20px;
+}/* mudei o lugar do menu de navegação */
+footer{
+    font-size: 30px; color: honeydew; background-color: red; text-align: center;
+} /*  mudei o lugar e tamanho de fonte do rodapé*/
+#cssh2 {
+    text-align: justify; color: limegreen; text-align: center;
+}
+#cssh3{
+    text-align: justify;color: limegreen; text-align: center;
+}
